@@ -1,0 +1,6 @@
+[
+  {"start":0,"end":7,"action":"Lay out two empty training tubes and the fictional sample list."},
+  {"start":7,"end":15,"action":"Apply the TR-01 label to the first tube."},
+  {"start":15,"end":24,"action":"Label the second tube. Its ID is unreadable from this angle."},
+  {"start":24,"end":32,"action":"Compare the tubes against the sample list before recording the check."}
+]
