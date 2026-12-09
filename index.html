@@ -29,7 +29,7 @@ const contours = [
 ];
 function syncMasks() {
  const time = clip.currentTime;
- get('masks').hidden = !get('show-masks').checked || clip.readyState < 2;
+ get('masks').toggleAttribute('hidden', !get('show-masks').checked || clip.readyState < 2);
  const right = time < 3 ? 1 : 2;
  const a = contours[right-1], b = contours[right];
  const blend = Math.max(0, Math.min(1, (time-a.time)/(b.time-a.time)));
