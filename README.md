@@ -1,5 +1,9 @@
 # Lab Video to SOP Draft
 
+[Try the live app](https://rbdx-ship.github.io/lab-video-sop/) · [Watch a 7-second lab clip](https://www.pexels.com/video/a-person-using-a-pipette-in-a-lab-8852385/)
+
+The lab clip shows a close-up of a scientist using a pipette. Footage by Mikhail Nilov via Pexels. The interactive walkthrough below uses a separate simulated training-tube case.
+
 A portfolio proof of concept for reviewing a laboratory SOP draft against its source recording. The fictional case follows two empty training tubes and includes an unreadable label that a reviewer resolves against a sample list.
 
 ## Run locally
