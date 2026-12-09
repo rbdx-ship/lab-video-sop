@@ -6,17 +6,57 @@
 <title>Lab Video to SOP Draft</title>
 <style>
 :root{color-scheme:dark;--night:#030710;--ice:#f2faff;--sky:#7fc8ff;--steel:#2f4b68;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
-*{box-sizing:border-box}body{margin:0;background:var(--night);color:#cce9ff;font:16px/1.55 system-ui,sans-serif}a{color:inherit}button,input,a{touch-action:manipulation}:focus-visible{outline:2px solid #3189d8;outline-offset:4px}.shell{width:min(1160px,calc(100% - 40px));margin:auto}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 0;border-bottom:1px solid #262c36;font:13px var(--mono)}.top a{text-decoration:none;color:var(--sky)}.hero{padding:clamp(44px,7vw,96px) 0 52px;background:radial-gradient(ellipse at 85% 20%,#0d2340,transparent 55%)}h1,h2,p{margin:0}h1{color:var(--ice);font-size:clamp(43px,7vw,86px);font-weight:300;letter-spacing:-.055em;line-height:1.03;max-width:12ch}h1 span{color:var(--sky)}.hero p{max-width:50ch;margin-top:22px;font-size:clamp(17px,2vw,21px);font-weight:350}.workspace{padding:34px 0 48px;background:var(--ice);color:var(--night);color-scheme:light}.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.panel{min-width:0;background:white;border:1px solid #c8e3f6;border-radius:18px;padding:clamp(16px,3vw,28px)}.recording{color:var(--ice);color-scheme:dark;background:linear-gradient(#0d1322,#0d1322) padding-box,linear-gradient(150deg,#385571,#99d3ff) border-box;border-color:transparent}.panel h2,.walkthrough h2{font-size:clamp(22px,3vw,30px);font-weight:400;letter-spacing:-.04em}.meta,label,#time{font:12px/1.5 var(--mono)}.meta{display:block;margin:6px 0 18px;color:#435770}.recording .meta{color:#b2cde4}canvas{width:100%;height:auto;display:block;border:1px solid #2f4b68;border-radius:9px;background:#18373e}.controls,.entry{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:12px}.controls{justify-content:space-between}button{border:1px solid transparent;border-radius:7px;padding:10px 13px;min-height:44px;background:var(--night);color:var(--ice);font:13px var(--mono);cursor:pointer}button:hover:not(:disabled){background:#17365c}button:disabled{opacity:.48;cursor:default}.recording button,.walkthrough button{background:#e5f4ff;color:var(--night)}.recording button:hover,.walkthrough button:hover{background:var(--sky)}input[type=range]{width:100%;margin:10px 0 0;accent-color:var(--sky)}ol{margin:0 0 18px;padding:0;list-style:none}li{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:center;border-top:1px solid #dee6eb;padding:9px 0}li button{background:var(--ice);border-color:#cbd9e5;color:#143c65}li button:hover:not(:disabled){background:#dceeff}.review{background:#edf7ff;border:1px solid #c8e3f6;border-radius:9px;padding:14px}.entry input{flex:1;min-width:130px;min-height:44px;padding:9px 12px;border:1px solid #a9bfd4;border-radius:7px;font:inherit}output{display:block;margin-top:10px;color:#354b63;font-size:14px}#export{margin-top:16px}.walkthrough{padding:32px 0 48px}.walkthrough p{margin:8px 0 16px;max-width:65ch;color:#cce9ff}@media(max-width:760px){.grid{grid-template-columns:1fr}.shell{width:calc(100% - 28px)}}
+*{box-sizing:border-box}body{margin:0;background:var(--night);color:#cce9ff;font:16px/1.55 system-ui,sans-serif}a{color:inherit}button,input,a{touch-action:manipulation}:focus-visible{outline:2px solid #3189d8;outline-offset:4px}.shell{width:min(1160px,calc(100% - 40px));margin:auto}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 0;border-bottom:1px solid #262c36;font:13px var(--mono)}.top a{text-decoration:none;color:var(--sky)}.hero{padding:clamp(44px,7vw,96px) 0 52px;background:radial-gradient(ellipse at 85% 20%,#0d2340,transparent 55%)}h1,h2,p{margin:0}h1{color:var(--ice);font-size:clamp(43px,7vw,86px);font-weight:300;letter-spacing:-.055em;line-height:1.03;max-width:12ch}h1 span{color:var(--sky)}.hero p{max-width:50ch;margin-top:22px;font-size:clamp(17px,2vw,21px);font-weight:350}.workspace{padding:34px 0 48px;background:var(--ice);color:var(--night);color-scheme:light}.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.panel{min-width:0;background:white;border:1px solid #c8e3f6;border-radius:18px;padding:clamp(16px,3vw,28px)}.recording{color:var(--ice);color-scheme:dark;background:linear-gradient(#0d1322,#0d1322) padding-box,linear-gradient(150deg,#385571,#99d3ff) border-box;border-color:transparent}.panel h2,.walkthrough h2{font-size:clamp(22px,3vw,30px);font-weight:400;letter-spacing:-.04em}.meta,label,#time{font:12px/1.5 var(--mono)}.meta{display:block;margin:6px 0 18px;color:#435770}.recording .meta{color:#b2cde4}video{aspect-ratio:16/9;width:100%;height:auto;display:block;border:1px solid #2f4b68;border-radius:9px;background:#18373e}.controls,.entry{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:12px}.controls{justify-content:space-between}button{border:1px solid transparent;border-radius:7px;padding:10px 13px;min-height:44px;background:var(--night);color:var(--ice);font:13px var(--mono);cursor:pointer}button:hover:not(:disabled){background:#17365c}button:disabled{opacity:.48;cursor:default}.recording button,.walkthrough button{background:#e5f4ff;color:var(--night)}.recording button:hover,.walkthrough button:hover{background:var(--sky)}input[type=range]{width:100%;margin:10px 0 0;accent-color:var(--sky)}ol{margin:0 0 18px;padding:0;list-style:none}li{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:center;border-top:1px solid #dee6eb;padding:9px 0}li button{background:var(--ice);border-color:#cbd9e5;color:#143c65}li button:hover:not(:disabled){background:#dceeff}.review{background:#edf7ff;border:1px solid #c8e3f6;border-radius:9px;padding:14px}.entry input{flex:1;min-width:130px;min-height:44px;padding:9px 12px;border:1px solid #a9bfd4;border-radius:7px;font:inherit}output{display:block;margin-top:10px;color:#354b63;font-size:14px}#export{margin-top:16px}.walkthrough{padding:32px 0 48px}.walkthrough p{margin:8px 0 16px;max-width:65ch;color:#cce9ff}@media(max-width:760px){.grid{grid-template-columns:1fr}.shell{width:calc(100% - 28px)}}
 </style>
 </head>
 <body>
 <nav class="top shell" aria-label="Project"><span>Lab SOP prototype</span><a href="https://github.com/rbdx-ship/lab-video-sop">View source ↗</a></nav>
 <main>
-<header class="hero"><div class="shell"><h1>Lab Video to <span>SOP Draft</span></h1><p>Review a draft against a simulated recording. Jump to the evidence, resolve an unreadable label, and export the draft.</p></div></header>
+<header class="hero"><div class="shell"><h1>Lab Video to <span>SOP Draft</span></h1><p>Review a draft against seven seconds of real lab footage. Jump to the visible actions, record what needs verification, and export the draft.</p></div></header>
 <div class="workspace"><div class="shell grid">
-<section class="panel recording"><h2>Procedure recording</h2><small class="meta">Simulated recording · Fictional sample IDs</small><canvas width="640" height="360" aria-label="Animated simulation of training tube labeling"></canvas><div class="controls"><button id="play">Play</button><span id="time"></span></div><input id="seek" aria-label="Recording position in seconds" type="range" min="0" max="32" step=".1" value="0"></section>
-<section class="panel"><h2>Draft SOP</h2><small class="meta" id="source">Hand-annotated example · Draft for review</small><ol id="steps"></ol><div class="review"><label for="label">Second tube ID · verify against the source list</label><div class="entry"><input id="label" autocomplete="off" placeholder="Enter sample ID"><button id="confirm">Confirm</button></div><output id="status" aria-live="polite">Pending review. The second tube label faces away from the camera.</output></div><button id="export" disabled>Download reviewed draft</button></section>
+<section class="panel recording"><h2>Procedure recording</h2><small class="meta">Lab footage by <a href="https://www.pexels.com/video/a-person-using-a-pipette-in-a-lab-8852385/">Mikhail Nilov via Pexels</a></small><video id="clip" src="https://videos.pexels.com/video-files/8852385/8852385-hd_1920_1080_30fps.mp4" controls playsinline preload="metadata" aria-label="Close-up of a gloved operator handling a tube and pipette"></video><p id="media-status" class="meta" hidden>Playback unavailable. <a href="https://www.pexels.com/video/a-person-using-a-pipette-in-a-lab-8852385/">Open the source clip on Pexels.</a></p></section>
+<section class="panel"><h2>Draft SOP</h2><small class="meta" id="source">Hand-annotated example · Draft for review</small><ol id="steps"></ol><div class="review"><label for="label">Reviewer note</label><div class="entry"><input id="label" autocomplete="off" placeholder="What needs verification?"><button id="confirm">Confirm</button></div><output id="status" aria-live="polite">Verify the pipette setting and sample identity against the source procedure.</output></div><button id="export" disabled>Download reviewed draft</button></section>
 </div></div>
-<section class="walkthrough shell"><h2>60-second guided walkthrough</h2><p id="guide">See how a reviewer checks the source, resolves the missing ID, and exports a traceable draft.</p><button id="tour">Start walkthrough</button></section>
-</main><script type="module" src="./app.js"></script>
+<section class="walkthrough shell"><h2>Guided walkthrough</h2><p id="guide">Play the clip, select a timestamp, and record any details that need verification.</p><button id="tour">Start walkthrough</button></section>
+</main><script type="module">
+const get = id => document.getElementById(id);
+const clip = get('clip');
+const steps = [
+  {start:0, stamp:'00:00', action:'A gloved hand holds a small clear tube with its opening facing the pipette tip.'},
+  {start:3, stamp:'00:03', action:'The operator keeps the tube opening aligned with the pipette tip while slightly repositioning the tube.'}
+];
+for (const step of steps) {
+  const item = document.createElement('li');
+  const button = document.createElement('button');
+  button.textContent = step.stamp;
+  button.setAttribute('aria-label','Jump to '+step.stamp);
+  button.disabled = true;
+  clip.addEventListener('loadedmetadata', () => {button.disabled = false;});
+  if (clip.readyState > 0) button.disabled = false;
+  button.onclick = () => {clip.pause(); clip.currentTime = step.start;};
+  item.append(button, step.action);
+  get('steps').append(item);
+}
+clip.addEventListener('error', () => {get('media-status').hidden = false;});
+if (clip.error) get('media-status').hidden = false;
+let note = '';
+get('label').oninput = () => {note = '';get('export').disabled = true;get('status').textContent = 'Review note pending.';};
+get('confirm').onclick = () => {
+  note = get('label').value.trim();
+  get('status').textContent = note ? 'Review note recorded.' : 'Enter a note about what needs verification.';
+  get('export').disabled = !note;
+};
+get('export').onclick = () => {
+  const draft = ['# Draft SOP excerpt — Tube and pipette handling','','## Observations',...steps.map(s => '['+s.stamp+'] '+s.action),'','## Review note',note,'','Source: https://www.pexels.com/video/a-person-using-a-pipette-in-a-lab-8852385/'].join('\n');
+  const link = document.createElement('a');
+  const url = URL.createObjectURL(new Blob([draft],{type:'text/markdown'}));
+  link.href = url; link.download = 'pipette-observation-draft.md'; link.click();
+  setTimeout(() => URL.revokeObjectURL(url),1000);
+};
+get('tour').onclick = () => {
+  if (clip.readyState > 0) clip.currentTime = 0;
+  clip.play().catch(() => {get('media-status').hidden = false;});
+  get('guide').textContent = 'Use the two timestamps to compare the tube position. Add a review note for the volume or sample identity before downloading the draft.';
+};
+</script>
 </body></html>
